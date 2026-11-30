@@ -516,9 +516,9 @@ We offer financing and lease to own programs
         <length>38</length>
         <width>8</width>
         <height>7.5</height>
-        <price>97500</price>
+        <price>89999</price>
         <slideouts/>
-        <description>2023 Twister 16' Stock 9' Outlaw Proline Conversion
+        <description>2023 Twister 16' {inventory.horse_size} 9' Outlaw Proline Conversion
 30' on the floor
 9' Outlaw Proline Conversions
 16' Livestock Area
@@ -547,7 +547,9 @@ Please contact our sales team to verify all options
 We offer financing
 We offer delivery
 Trailer on consignments, NO TRADES
-(573) 869-0231</description>
+(573) 869-0231
+5864 Highway 24
+Palmyra, MO 63461</description>
         <lqlength/>
         <loadtype>Stock</loadtype>
         <construction/>
@@ -570,6 +572,83 @@ Trailer on consignments, NO TRADES
           <image8>https://trailerops-dealer-storage.s3.us-west-1.amazonaws.com/fttrailers/inventory/photos/14/100214-1030.lg.jpg</image8>
           <image9>https://trailerops-dealer-storage.s3.us-west-1.amazonaws.com/fttrailers/inventory/photos/14/100214-1031.lg.jpg</image9>
           <image10>https://trailerops-dealer-storage.s3.us-west-1.amazonaws.com/fttrailers/inventory/photos/14/100214-1032.lg.jpg</image10>
+        </images>
+      </inventoryitem>
+      <inventoryitem>
+        <type>Horse Trailer</type>
+        <stocknumber>10129C</stocknumber>
+        <year>2018</year>
+        <condition>Used</condition>
+        <make>Merhow</make>
+        <model>Stock Combo</model>
+        <status>Available</status>
+        <onorder>false</onorder>
+        <hitch>Gooseneck</hitch>
+        <horses/>
+        <axles>2</axles>
+        <length>41</length>
+        <width>8</width>
+        <height>7.5</height>
+        <price>63000</price>
+        <slideouts>1</slideouts>
+        <description>2018 Merhow {inventory.horse_size} Combo 13'6 LQ w/ Bunk Room 16' Stockback
+41' overall length
+8' wide
+13'6 LQ
+Midtack with bunks
+Side tack with saddle racks, bridle hooks and blanket rack
+Slideout
+Ducted A/C
+Sofa Sleeper
+Kitchen sink
+Microwave
+6.0 Fridge
+Recessed Stovetop
+Shower
+Toilet
+Bathroom Sink
+Hay Rack
+WERM Flooring in stock area
+Cut Gate
+Please contact our sales team to verify all options
+We offer financing
+We offer delivery
+Trailer on consignments, NO TRADES
+(573) 869-0231
+5864 Highway 24
+Palmyra, MO 63461</description>
+        <lqlength>6</lqlength>
+        <loadtype>Stock</loadtype>
+        <construction/>
+        <emptyweight/>
+        <gtwr/>
+        <vin>1M9L04122J1031568</vin>
+        <livingquarters>true</livingquarters>
+        <midtack>true</midtack>
+        <manger>false</manger>
+        <rearramp>false</rearramp>
+        <sideramp>false</sideramp>
+        <images>
+          <image1>https://trailerops-dealer-storage.s3.us-west-1.amazonaws.com/fttrailers/inventory/photos/13/100213-1001.lg.jpg</image1>
+          <image2>https://trailerops-dealer-storage.s3.us-west-1.amazonaws.com/fttrailers/inventory/photos/13/100213-1003.lg.jpg</image2>
+          <image3>https://trailerops-dealer-storage.s3.us-west-1.amazonaws.com/fttrailers/inventory/photos/13/100213-1004.lg.jpg</image3>
+          <image4>https://trailerops-dealer-storage.s3.us-west-1.amazonaws.com/fttrailers/inventory/photos/13/100213-1005.lg.jpg</image4>
+          <image5>https://trailerops-dealer-storage.s3.us-west-1.amazonaws.com/fttrailers/inventory/photos/13/100213-1006.lg.jpg</image5>
+          <image6>https://trailerops-dealer-storage.s3.us-west-1.amazonaws.com/fttrailers/inventory/photos/13/100213-1007.lg.jpg</image6>
+          <image7>https://trailerops-dealer-storage.s3.us-west-1.amazonaws.com/fttrailers/inventory/photos/13/100213-1008.lg.jpg</image7>
+          <image8>https://trailerops-dealer-storage.s3.us-west-1.amazonaws.com/fttrailers/inventory/photos/13/100213-1009.lg.jpg</image8>
+          <image9>https://trailerops-dealer-storage.s3.us-west-1.amazonaws.com/fttrailers/inventory/photos/13/100213-1010.lg.jpg</image9>
+          <image10>https://trailerops-dealer-storage.s3.us-west-1.amazonaws.com/fttrailers/inventory/photos/13/100213-1011.lg.jpg</image10>
+          <image11>https://trailerops-dealer-storage.s3.us-west-1.amazonaws.com/fttrailers/inventory/photos/13/100213-1012.lg.jpg</image11>
+          <image12>https://trailerops-dealer-storage.s3.us-west-1.amazonaws.com/fttrailers/inventory/photos/13/100213-1013.lg.jpg</image12>
+          <image13>https://trailerops-dealer-storage.s3.us-west-1.amazonaws.com/fttrailers/inventory/photos/13/100213-1014.lg.jpg</image13>
+          <image14>https://trailerops-dealer-storage.s3.us-west-1.amazonaws.com/fttrailers/inventory/photos/13/100213-1015.lg.jpg</image14>
+          <image15>https://trailerops-dealer-storage.s3.us-west-1.amazonaws.com/fttrailers/inventory/photos/13/100213-1016.lg.jpg</image15>
+          <image16>https://trailerops-dealer-storage.s3.us-west-1.amazonaws.com/fttrailers/inventory/photos/13/100213-1017.lg.jpg</image16>
+          <image17>https://trailerops-dealer-storage.s3.us-west-1.amazonaws.com/fttrailers/inventory/photos/13/100213-1018.lg.jpg</image17>
+          <image18>https://trailerops-dealer-storage.s3.us-west-1.amazonaws.com/fttrailers/inventory/photos/13/100213-1019.lg.jpg</image18>
+          <image19>https://trailerops-dealer-storage.s3.us-west-1.amazonaws.com/fttrailers/inventory/photos/13/100213-1020.lg.jpg</image19>
+          <image20>https://trailerops-dealer-storage.s3.us-west-1.amazonaws.com/fttrailers/inventory/photos/13/100213-1021.lg.jpg</image20>
         </images>
       </inventoryitem>
       <inventoryitem>
@@ -938,59 +1017,6 @@ We offer financing and lease to own programs
           <image5>https://trailerops-dealer-storage.s3.us-west-1.amazonaws.com/fttrailers/inventory/photos/94/100194-1159.lg.jpg</image5>
           <image6>https://trailerops-dealer-storage.s3.us-west-1.amazonaws.com/fttrailers/inventory/photos/94/100194-1160.lg.jpg</image6>
           <image7>https://trailerops-dealer-storage.s3.us-west-1.amazonaws.com/fttrailers/inventory/photos/94/100194-1161.lg.jpg</image7>
-        </images>
-      </inventoryitem>
-      <inventoryitem>
-        <type>Stock Trailer</type>
-        <stocknumber>10112</stocknumber>
-        <year>2027</year>
-        <condition>New</condition>
-        <make>Featherlite Trailers</make>
-        <model>Stock Trailer</model>
-        <status>Available</status>
-        <onorder>false</onorder>
-        <hitch>Gooseneck</hitch>
-        <horses/>
-        <axles>2</axles>
-        <length>24</length>
-        <width>6.7</width>
-        <height>6.5</height>
-        <price>31999</price>
-        <slideouts/>
-        <description>2027 Featherlite 24'' Stock Trailer
-24' length
-6'7" wide
-6'6" tall
-(2) 7k torsion axles
-electric brakes
-(2) center gates with sliders
-interior lights
-exterior lights
-mill finish aluminum sheets on nose
-5864 Highway 24
-Palmyra, MO 63461</description>
-        <lqlength/>
-        <loadtype>Stock</loadtype>
-        <construction>Aluminum</construction>
-        <emptyweight/>
-        <gtwr/>
-        <vin>4FGB22420TC166865</vin>
-        <livingquarters>false</livingquarters>
-        <midtack>false</midtack>
-        <manger>false</manger>
-        <rearramp>false</rearramp>
-        <sideramp>false</sideramp>
-        <images>
-          <image1>https://trailerops-dealer-storage.s3.us-west-1.amazonaws.com/fttrailers/inventory/photos/93/100193-1253.lg.jpg</image1>
-          <image2>https://trailerops-dealer-storage.s3.us-west-1.amazonaws.com/fttrailers/inventory/photos/93/100193-1244.lg.jpg</image2>
-          <image3>https://trailerops-dealer-storage.s3.us-west-1.amazonaws.com/fttrailers/inventory/photos/93/100193-1245.lg.jpg</image3>
-          <image4>https://trailerops-dealer-storage.s3.us-west-1.amazonaws.com/fttrailers/inventory/photos/93/100193-1246.lg.jpg</image4>
-          <image5>https://trailerops-dealer-storage.s3.us-west-1.amazonaws.com/fttrailers/inventory/photos/93/100193-1247.lg.jpg</image5>
-          <image6>https://trailerops-dealer-storage.s3.us-west-1.amazonaws.com/fttrailers/inventory/photos/93/100193-1248.lg.jpg</image6>
-          <image7>https://trailerops-dealer-storage.s3.us-west-1.amazonaws.com/fttrailers/inventory/photos/93/100193-1249.lg.jpg</image7>
-          <image8>https://trailerops-dealer-storage.s3.us-west-1.amazonaws.com/fttrailers/inventory/photos/93/100193-1250.lg.jpg</image8>
-          <image9>https://trailerops-dealer-storage.s3.us-west-1.amazonaws.com/fttrailers/inventory/photos/93/100193-1251.lg.jpg</image9>
-          <image10>https://trailerops-dealer-storage.s3.us-west-1.amazonaws.com/fttrailers/inventory/photos/93/100193-1252.lg.jpg</image10>
         </images>
       </inventoryitem>
       <inventoryitem>
