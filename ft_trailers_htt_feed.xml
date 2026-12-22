@@ -11,6 +11,60 @@
       <locationstate>MO</locationstate>
       <locationzip>63461</locationzip>
       <inventoryitem>
+        <type>Horse Trailer</type>
+        <stocknumber>10150C</stocknumber>
+        <year>2013</year>
+        <condition>Used</condition>
+        <make>Platinum</make>
+        <model>Stock Combo</model>
+        <status>Available</status>
+        <onorder>false</onorder>
+        <hitch>Gooseneck</hitch>
+        <horses/>
+        <axles>2</axles>
+        <length>20</length>
+        <width>7</width>
+        <height>7</height>
+        <price>34500</price>
+        <slideouts/>
+        <description>2013 Platinum 20' Stock Combo
+small weekender package in tack room
+4' tack
+30 AMP hook up (professionally installed)
+saddle racks
+bridle hooks
+A/C Unit
+plexiglass
+(2) 7k axles
+Electric Brakes
+power awning
+16" Wheels
+hydraulic jack
+5864 Highway 24
+Palmyra, MO 63461</description>
+        <lqlength/>
+        <loadtype>Stock</loadtype>
+        <construction/>
+        <emptyweight/>
+        <gtwr/>
+        <vin>5HMXG2024D1006530</vin>
+        <livingquarters>false</livingquarters>
+        <midtack>false</midtack>
+        <manger>false</manger>
+        <rearramp>false</rearramp>
+        <sideramp>false</sideramp>
+        <images>
+          <image1>https://trailerops-dealer-storage.s3.us-west-1.amazonaws.com/fttrailers/inventory/photos/44/100244-1358.lg.jpg</image1>
+          <image2>https://trailerops-dealer-storage.s3.us-west-1.amazonaws.com/fttrailers/inventory/photos/44/100244-1360.lg.jpg</image2>
+          <image3>https://trailerops-dealer-storage.s3.us-west-1.amazonaws.com/fttrailers/inventory/photos/44/100244-1353.lg.jpg</image3>
+          <image4>https://trailerops-dealer-storage.s3.us-west-1.amazonaws.com/fttrailers/inventory/photos/44/100244-1354.lg.jpg</image4>
+          <image5>https://trailerops-dealer-storage.s3.us-west-1.amazonaws.com/fttrailers/inventory/photos/44/100244-1355.lg.jpg</image5>
+          <image6>https://trailerops-dealer-storage.s3.us-west-1.amazonaws.com/fttrailers/inventory/photos/44/100244-1356.lg.jpg</image6>
+          <image7>https://trailerops-dealer-storage.s3.us-west-1.amazonaws.com/fttrailers/inventory/photos/44/100244-1357.lg.jpg</image7>
+          <image8>https://trailerops-dealer-storage.s3.us-west-1.amazonaws.com/fttrailers/inventory/photos/44/100244-1359.lg.jpg</image8>
+        </images>
+      </inventoryitem>
+      <inventoryitem>
         <type>Stock Trailer</type>
         <stocknumber>10146</stocknumber>
         <year>2024</year>
@@ -1405,63 +1459,6 @@ Remote Consignment</description>
           <image21>https://trailerops-dealer-storage.s3.us-west-1.amazonaws.com/fttrailers/inventory/photos/45/100145-617.lg.jpg</image21>
           <image22>https://trailerops-dealer-storage.s3.us-west-1.amazonaws.com/fttrailers/inventory/photos/45/100145-619.lg.jpg</image22>
           <image23>https://trailerops-dealer-storage.s3.us-west-1.amazonaws.com/fttrailers/inventory/photos/45/100145-620.lg.jpg</image23>
-        </images>
-      </inventoryitem>
-      <inventoryitem>
-        <type>Stock Trailer</type>
-        <stocknumber>10050</stocknumber>
-        <year>2026</year>
-        <condition>New</condition>
-        <make>Delta Trailers</make>
-        <model>Livestock Bumper Pull</model>
-        <status>Available</status>
-        <onorder>false</onorder>
-        <hitch>Bumper Pull</hitch>
-        <horses/>
-        <axles>2</axles>
-        <length>12</length>
-        <width>6</width>
-        <height>6.5</height>
-        <price>8199</price>
-        <slideouts/>
-        <description>2026 Delta 12' Livestock Bumper Pull
-12' Length
-6' Width
-6'6" Height
-(2) 3500 lb axles
-Electric Brakes
-2" Bumper Coupler
-Single Jack
-Pressure Treated Pine Floor
-All LED Lights
-Arizona Beige Color
-Aluminum Diamondplate Rock Guard
-48" Sides
-Rear Gate Full Swing w/ Slider
-Please contact our sales team to verify all options
-We accept trades
-We offer delivery
-We offer financing and lease to own programs
-(573) 869-0231
-5864 Highway 24
-Palmyra, MO 63461</description>
-        <lqlength/>
-        <loadtype>Stock</loadtype>
-        <construction>Aluminum</construction>
-        <emptyweight/>
-        <gtwr/>
-        <vin>4MWBS1225TN070648</vin>
-        <livingquarters>false</livingquarters>
-        <midtack>false</midtack>
-        <manger>false</manger>
-        <rearramp>false</rearramp>
-        <sideramp>false</sideramp>
-        <images>
-          <image1>https://trailerops-dealer-storage.s3.us-west-1.amazonaws.com/fttrailers/inventory/photos/96/100096-666.lg.jpg</image1>
-          <image2>https://trailerops-dealer-storage.s3.us-west-1.amazonaws.com/fttrailers/inventory/photos/96/100096-667.lg.jpg</image2>
-          <image3>https://trailerops-dealer-storage.s3.us-west-1.amazonaws.com/fttrailers/inventory/photos/96/100096-668.lg.jpg</image3>
-          <image4>https://trailerops-dealer-storage.s3.us-west-1.amazonaws.com/fttrailers/inventory/photos/96/100096-669.lg.jpg</image4>
-          <image5>https://trailerops-dealer-storage.s3.us-west-1.amazonaws.com/fttrailers/inventory/photos/96/100096-670.lg.jpg</image5>
         </images>
       </inventoryitem>
       <inventoryitem>
