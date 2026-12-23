@@ -66,6 +66,39 @@ Palmyra, MO 63461</description>
       </inventoryitem>
       <inventoryitem>
         <type>Stock Trailer</type>
+        <stocknumber>10124B</stocknumber>
+        <year>2014</year>
+        <condition>Used</condition>
+        <make>Kiefer Built</make>
+        <model>7'x24' Kiefer Built Livestock</model>
+        <status>Available</status>
+        <onorder>false</onorder>
+        <hitch>Gooseneck</hitch>
+        <horses/>
+        <axles>2</axles>
+        <length>24</length>
+        <width>7</width>
+        <height/>
+        <price>13500</price>
+        <slideouts/>
+        <description>7'x24' Kiefer Built Livestock
+5864 Highway 24
+Palmyra, MO 63461</description>
+        <lqlength/>
+        <loadtype>Stock</loadtype>
+        <construction/>
+        <emptyweight/>
+        <gtwr/>
+        <vin>1DVA22429EK06011</vin>
+        <livingquarters>false</livingquarters>
+        <midtack>false</midtack>
+        <manger>false</manger>
+        <rearramp>false</rearramp>
+        <sideramp>false</sideramp>
+        <images/>
+      </inventoryitem>
+      <inventoryitem>
+        <type>Stock Trailer</type>
         <stocknumber>10146</stocknumber>
         <year>2024</year>
         <condition>New</condition>
