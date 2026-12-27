@@ -8,6 +8,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: open-range-feed
+  cancel-in-progress: false
+
 jobs:
   update-feed:
     runs-on: ubuntu-latest
@@ -16,169 +20,48 @@ jobs:
       - name: Check out repository
         uses: actions/checkout@v6
 
-      - name: Download Open Range feed with retry
+      - name: Download and validate separate Kansas and Iowa feeds
         env:
           DATALINK_OPEN_RANGE_URL: ${{ secrets.DATALINK_OPEN_RANGE_URL }}
         run: |
           python - <<'PY'
           from urllib.request import Request, urlopen
           from pathlib import Path
-          import xml.etree.ElementTree as ET
+          from open_range_split_feed import split_file
           import os
           import time
 
           url = os.environ["DATALINK_OPEN_RANGE_URL"]
-          published = Path("open-range-trailer-sales.xml")
-          staged = Path("open-range-trailer-sales.xml.tmp")
-
-          for attempt in range(1, 11):
-              print(f"Attempt {attempt} of 10...")
-
-              try:
-                  request = Request(
-                      url,
-                      headers={"User-Agent": "Mozilla/5.0"}
-                  )
-
-                  with urlopen(request, timeout=60) as response:
-                      data = response.read()
-
-                  root = ET.fromstring(data)
-
-                  if root.tag.lower() == "error":
-                      print("Datalink says:", (root.text or "").strip())
-
-                  elif root.find(".//dealerid") is None:
-                      print("Export incomplete: no dealer ID present.")
-
-                  elif (root.findtext(".//dealerid") or "").strip() != "875":
-                      found = (root.findtext(".//dealerid") or "").strip()
-                      print(
-                          "Export incomplete: dealer 875 absent "
-                          f"(found {found!r})."
-                      )
-
-                  elif root.find(".//inventoryitem") is None:
-                      print("Export incomplete: no inventory items present.")
-
-                  else:
-                      items = list(root.iter("inventoryitem"))
-
-                      print("Datalink dealer ID: 875")
-                      print("Inventory items:", len(items))
-
-                      staged.write_bytes(data)
-                      staged.replace(published)
-
-                      print("Complete Open Range payload received and staged.")
+          staged = Path("open-range-source.xml.tmp")
+          try:
+              for attempt in range(1, 11):
+                  print(f"Attempt {attempt} of 10...")
+                  try:
+                      request = Request(url, headers={"User-Agent": "Mozilla/5.0"})
+                      with urlopen(request, timeout=60) as response:
+                          staged.write_bytes(response.read())
+                      split_file(staged, Path("."))
+                      print("Both Open Range feeds validated.")
                       break
-
-              except Exception as e:
-                  print("Download attempt failed:", e)
-
-              if attempt < 10:
-                  print("Waiting 30 seconds before trying again...")
-                  time.sleep(30)
-
-          else:
-              raise SystemExit(
-                  "ERROR: Datalink did not return a complete dealer 875 export "
-                  "after 10 attempts. Published XML left unchanged."
-              )
+                  except Exception as exc:
+                      print("Download or validation failed:", exc)
+                  if attempt < 10:
+                      time.sleep(30)
+              else:
+                  raise SystemExit("ERROR: no complete, validated Open Range feed; existing published files unchanged.")
+          finally:
+              staged.unlink(missing_ok=True)
           PY
 
-      - name: Add HTT location ID
-        run: |
-          python - <<'PY'
-          import xml.etree.ElementTree as ET
-
-          path = "open-range-trailer-sales.xml"
-
-          tree = ET.parse(path)
-          root = tree.getroot()
-
-          dealerids = [
-              (elem.text or "").strip()
-              for elem in root.iter("dealerid")
-          ]
-
-          if "875" not in dealerids:
-              raise SystemExit("ERROR: Expected dealer ID 875 was not found.")
-
-          locations = list(root.iter("location"))
-
-          if not locations:
-              raise SystemExit("ERROR: No locations found in feed.")
-
-          changed = 0
-
-          for location in locations:
-              locationid = location.find("locationid")
-
-              if locationid is None:
-                  locationid = ET.SubElement(location, "locationid")
-
-              current = (locationid.text or "").strip()
-
-              if current != "30119":
-                  locationid.text = "30119"
-                  changed += 1
-
-          tree.write(
-              path,
-              encoding="utf-8",
-              xml_declaration=True
-          )
-
-          print("Dealer ID confirmed: 875")
-          print("Locations found:", len(locations))
-          print("Locations changed:", changed)
-          print("All Open Range locations assigned HTT location ID 30119")
-          PY
-          
-      - name: Validate XML and stock numbers
-        run: |
-          python - <<'PY'
-          import xml.etree.ElementTree as ET
-          from collections import Counter
-
-          path = "open-range-trailer-sales.xml"
-          tree = ET.parse(path)
-          root = tree.getroot()
-
-          print("XML validated successfully")
-
-          stocknumbers = []
-
-          for elem in root.iter("stocknumber"):
-              value = (elem.text or "").strip()
-              if value:
-                  stocknumbers.append(value)
-
-          counts = Counter(stocknumbers)
-          duplicates = [x for x, count in counts.items() if count > 1]
-
-          print("Stock numbers found:", len(stocknumbers))
-          print("Unique stock numbers:", len(counts))
-
-          if duplicates:
-              print("WARNING - duplicate stock numbers:")
-              for x in duplicates:
-                  print(x)
-          else:
-              print("No duplicate stock numbers found.")
-          PY
-
-      - name: Save updated feed
+      - name: Save both updated feeds
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-
-          git add open-range-trailer-sales.xml
+          git add open-range-trailer-sales.xml open-range-trailer-sales-iowa.xml
 
           if git diff --cached --quiet; then
-            echo "Feed has not changed."
+            echo "Feeds have not changed."
           else
-            git commit -m "Update Open Range Trailer Sales feed"
+            git commit -m "Update Open Range Trailer Sales feeds (Kansas and Iowa)"
             git push
           fi
